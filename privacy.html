@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for DeckSim: local storage, optional multiplayer rooms, and external card imports.">
+  <title>DeckSim Privacy Policy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html">Deck<span>Sim</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Support</a>
+        <a aria-current="page" href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container policy">
+    <div class="intro">
+      <p class="eyebrow">DeckSim for iPhone and iPad</p>
+      <h1>Privacy Policy</h1>
+      <p>Effective December 26, 2026</p>
+      <p>DeckSim is a tabletop card game simulator designed to minimize data collection. DeckSim requires zero user accounts, has no login, includes zero advertising Software Development Kits (SDKs), performs zero cross-app tracking, and sends zero analytics telemetry.</p>
+    </div>
+    <section class="section" aria-labelledby="local-storage">
+      <h2 id="local-storage">Local device storage</h2>
+      <p>DeckSim stores application preferences (such as your chosen display name and server Uniform Resource Locator (URL)) on your device using Apple <code>UserDefaults</code> and local web storage.</p>
+      <p>Saved custom decks, custom game templates, uploaded local assets, and cached card artwork stay on your device in <code>IndexedDB</code> and Cache Storage (<code>CacheStorage</code>) until you delete them inside the app or remove the app from your device. Solo offline sessions run completely on your device without sending game state to any server.</p>
+    </section>
+    <section class="section" aria-labelledby="multiplayer">
+      <h2 id="multiplayer">Optional live multiplayer</h2>
+      <p>Connecting to live multiplayer is optional. When you create or join an online room at <a href="https://decksim.onrender.com">https://decksim.onrender.com</a> (or another server host you configure), your seat display name, room actions, hashed reconnect tokens, and any card images you upload to the room are transmitted to the multiplayer server solely to synchronize the game table across participants.</p>
+      <p>Room state on the multiplayer server is temporary. Rooms expire automatically after inactivity and clear on server restart. DeckSim does not build user profiles or track players across sessions.</p>
+    </section>
+    <section class="section" aria-labelledby="external-imports">
+      <h2 id="external-imports">Optional external card and deck imports</h2>
+      <p>When you choose to browse metagame decks, resolve a deck URL, or load card artwork from online sources, requests are sent to fetch public card images and decklists from external services. Supported sources include Wikimedia Commons, Scryfall, MTGTop8, EDHREC, MTGAZone, Archidekt, MTGO.com, CubeCobra, and TCGdex.</p>
+      <p>Those requests happen only when you trigger a browse or import action and are subject to each external service's own privacy policy. Public, non-personal card metadata and metagame listings may be cached temporarily on the DeckSim server or in local device storage to reduce repeated upstream requests.</p>
+    </section>
+    <section class="section" aria-labelledby="fan-content">
+      <h2 id="fan-content">Fan content attribution</h2>
+      <p>Unofficial Magic: The Gathering (MTG) card data and imagery fetched from Scryfall are unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Wizards of the Coast Fan Content Policy</a>. DeckSim is not approved or endorsed by Wizards of the Coast. Portions of the materials used are property of Wizards of the Coast.</p>
+    </section>
+    <section class="section" aria-labelledby="support-website">
+      <h2 id="support-website">Support website and email</h2>
+      <p>This support website uses zero analytics scripts, advertising trackers, or web forms. It is hosted on GitHub Pages, which logs visitor Internet Protocol (IP) addresses for security and reliability as described in the <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages documentation</a>.</p>
+      <p>If you email <a href="mailto:apple@alexnauda.com">apple@alexnauda.com</a> for support, your sender email address and message contents are used only to respond to your request. Do not send sensitive personal information or credentials in support emails.</p>
+    </section>
+    <section class="section contact-panel" aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <p>For questions about this Privacy Policy or requests regarding support correspondence, email <a href="mailto:apple@alexnauda.com">apple@alexnauda.com</a>.</p>
+      <p>Updates to this policy are posted on this page with an updated effective date.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><span>DeckSim</span><a href="index.html">Support</a></div>
+  </footer>
+</body>
+</html>
